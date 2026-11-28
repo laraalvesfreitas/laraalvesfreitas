@@ -1,16 +1,24 @@
 # 👩🏻‍💻 Olá! Eu sou a Lara Alves!
 
-**`Analista de Integrações & Automação Júnior | APIs REST | SQL | QA`**
+**`Analista de Sistemas Júnior | APIs REST | SQL | QA`**
 
 
 ## Sobre mim
 
-Bacharel em Sistemas de Informação pela PUC Minas, com experiência em integrações de e-commerce (conexão de lojas com ERPs e correção de dados exportados) e em testes de software. Tenho conhecimento em testes de APIs REST com Postman, SQL, automação E2E com Cypress e JavaScript, e estou evoluindo em Python para consumo de APIs e automação.
+Analista de sistemas júnior, formada em Sistemas de Informação pela PUC Minas, com experiência em integrações, dados e testes de software.
+
+Na Bagy, conectei lojas de clientes a ERPs (Bling e Tiny) e corrigi erros e dados de produtos exportados. Na Prefeitura de Belo Horizonte, fui estagiária de QA, escrevendo e executando casos de teste e registrando bugs no GLPI.
+
+Trabalho com SQL, APIs REST (Postman), Git e Cypress, e estou evoluindo em Python para consumir APIs e automatizar tarefas.
 
 📍 Belo Horizonte - MG | Aberta a oportunidades híbridas ou remotas.
 
 
 ## Especialidades
+
+#### 🗄️ Banco de Dados
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
 
 #### 🔌 APIs e Integrações
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -20,10 +28,6 @@ Bacharel em Sistemas de Informação pela PUC Minas, com experiência em integra
 ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e)
 ![Gherkin](https://img.shields.io/badge/Gherkin-4ABC5B?style=for-the-badge&logo=cucumber&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-#### 🗄️ Banco de Dados
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
 
 #### 🔧 Ferramentas & Versionamento
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -107,9 +111,9 @@ Projeto de testes exploratórios e funcionais realizado na aplicação Swag Labs
 
 ## Foco Atual de Estudos
 
+- **SQL:** consultas e análise de dados.
 - **Python para integrações e automação:** consumo de APIs REST com `requests` e criação de scripts para automatizar rotinas e testes.
 - **Automação de Testes:** aprimorando testes End-to-End (E2E) com Cypress e integração contínua (CI).
-- **SQL:** consultas e análise de dados.
 
 
 ## Estatísticas GitHub
